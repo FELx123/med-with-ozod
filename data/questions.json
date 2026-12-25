@@ -1,0 +1,102 @@
+[
+  {
+    "id": "anatomy",
+    "title": "Anatomiya",
+    "subtitle": "Inson tanasining tuzilishi",
+    "icon": "✳",
+    "color": "blue",
+    "difficulty": "beginner",
+    "xp": 120,
+    "price": 0,
+    "modules": [
+      { "id": "anatomy-basics", "name": "Tayanch-harakat tizimi", "questions": [
+        { "id": "a1", "question": "Voyaga yetgan inson skeletida odatda nechta suyak bo‘ladi?", "options": ["206 ta", "180 ta", "230 ta", "150 ta"], "answer": 0, "explanation": "Voyaga yetgan inson skeleti odatda 206 ta suyakdan tashkil topadi. Bolalik davrida ayrim suyaklar hali qo‘shilmagan bo‘ladi." },
+        { "id": "a2", "question": "Inson tanasidagi eng uzun suyak qaysi?", "options": ["Yelka suyagi", "Son suyagi", "Boldir suyagi", "Umurtqa"], "answer": 1, "explanation": "Son suyagi (femur) tanadagi eng uzun va mustahkam suyak hisoblanadi." },
+        { "id": "a3", "question": "Yurakning qaysi bo‘limi qonni katta qon aylanish doirasiga haydaydi?", "options": ["O‘ng bo‘lmacha", "O‘ng qorincha", "Chap bo‘lmacha", "Chap qorincha"], "answer": 3, "explanation": "Chap qorincha kislorodga boy qonni aorta orqali butun tana bo‘ylab haydaydi." },
+        { "id": "a4", "question": "O‘pka gaz almashinuvi asosan qayerda sodir bo‘ladi?", "options": ["Bronxlarda", "Alveolalarda", "Traxeyada", "Plevrada"], "answer": 1, "explanation": "Alveolalar — o‘pkadagi mayda havo pufakchalari bo‘lib, kislorod va karbonat angidrid almashinuvi shu yerda sodir bo‘ladi." }
+      ]},
+      { "id": "anatomy-organs", "name": "Ichki a’zolar", "questions": [
+        { "id": "a5", "question": "Buyrakning asosiy funksional birligi nima?", "options": ["Neyron", "Nefron", "Alveola", "Akson"], "answer": 1, "explanation": "Nefron buyrakning strukturaviy va funksional birligi bo‘lib, qonni filtrlashda qatnashadi." },
+        { "id": "a6", "question": "Odam tanasidagi eng katta a’zo qaysi?", "options": ["Jigar", "O‘pka", "Teri", "Ingichka ichak"], "answer": 2, "explanation": "Teri tana yuzasini qoplaydigan va tashqi muhitdan himoya qiladigan eng katta a’zodir." }
+      ]}
+    ]
+  },
+  {
+    "id": "histology",
+    "title": "Gistologiya",
+    "subtitle": "Hujayra va to‘qimalar olami",
+    "icon": "◉",
+    "color": "violet",
+    "difficulty": "intermediate",
+    "xp": 160,
+    "price": 0,
+    "modules": [
+      { "id": "histo-tissues", "name": "Asosiy to‘qimalar", "questions": [
+        { "id": "h1", "question": "Inson organizmida nechta asosiy to‘qima turi farqlanadi?", "options": ["2 ta", "3 ta", "4 ta", "5 ta"], "answer": 2, "explanation": "Organizmda epiteliy, biriktiruvchi, mushak va nerv to‘qimalari — to‘rtta asosiy to‘qima turi mavjud." },
+        { "id": "h2", "question": "Qon qaysi to‘qima turiga kiradi?", "options": ["Epiteliy", "Biriktiruvchi", "Mushak", "Nerv"], "answer": 1, "explanation": "Qon suyuq biriktiruvchi to‘qima bo‘lib, transport, himoya va boshqaruv vazifalarini bajaradi." },
+        { "id": "h3", "question": "Epiteliy to‘qimasining asosiy vazifalaridan biri qaysi?", "options": ["Qisqarish", "Impuls o‘tkazish", "Qoplash va himoya qilish", "Qonni haydash"], "answer": 2, "explanation": "Epiteliy to‘qimasi tana yuzasi va ichki bo‘shliqlarni qoplaydi, himoya va sekretsiya vazifalarini bajaradi." },
+        { "id": "h4", "question": "Neyronning impuls qabul qiluvchi qisqa o‘simtalari nima deyiladi?", "options": ["Aksonlar", "Dendritlar", "Miofibrillalar", "Sinapslar"], "answer": 1, "explanation": "Dendritlar boshqa hujayralardan keladigan signallarni qabul qiladi; akson esa impulsni hujayradan uzoqqa uzatadi." }
+      ]},
+      { "id": "histo-cell", "name": "Hujayra tuzilishi", "questions": [
+        { "id": "h5", "question": "Hujayrada energiya ishlab chiqarishning asosiy qismi qaysi organoidda kechadi?", "options": ["Lizosoma", "Mitoxondriya", "Golji apparati", "Ribosoma"], "answer": 1, "explanation": "Mitoxondriya hujayra nafas olishi va ATP sintezining asosiy markazidir." },
+        { "id": "h6", "question": "Oqsil sintezi qaysi organoidda amalga oshadi?", "options": ["Ribosoma", "Sentrosoma", "Lizosoma", "Yadrocha"], "answer": 0, "explanation": "Ribosomalar mRNK bo‘yicha aminokislotalarni birlashtirib oqsil sintez qiladi." }
+      ]}
+    ]
+  },
+  {
+    "id": "microbiology",
+    "title": "Mikrobiologiya",
+    "subtitle": "Mikroorganizmlar va immunitet",
+    "icon": "⌬",
+    "color": "mint",
+    "difficulty": "advanced",
+    "xp": 200,
+    "price": 0,
+    "modules": [
+      { "id": "micro-basics", "name": "Bakteriyalar asoslari", "questions": [
+        { "id": "m1", "question": "Gram-musbat bakteriyalar hujayra devorida qaysi modda ko‘p bo‘ladi?", "options": ["Peptidoglikan", "Xitin", "Selluloza", "Ergosterol"], "answer": 0, "explanation": "Gram-musbat bakteriyalar qalin peptidoglikan qatlamiga ega, shu sababli Gram usulida binafsha rangni saqlaydi." },
+        { "id": "m2", "question": "Viruslar ko‘payishi uchun nima zarur?", "options": ["Faqat suv", "Tirik hujayra", "Quyosh nuri", "Ozuqa agar"], "answer": 1, "explanation": "Viruslar hujayrasiz ko‘payolmaydi; ular xo‘jayin hujayrasining mexanizmlaridan foydalanadi." },
+        { "id": "m3", "question": "Antibiotiklar odatda qaysi mikroorganizmlarga qarshi qo‘llanadi?", "options": ["Bakteriyalarga", "Viruslarga", "Barcha zamburug‘larga", "Gelmintlarga"], "answer": 0, "explanation": "Antibiotiklar bakteriyalarga qarshi ta’sir qiladi. Virusli infeksiyalarda ular samara bermaydi." },
+        { "id": "m4", "question": "Sterilizatsiyaning maqsadi nima?", "options": ["Faqat bakteriyalar sonini kamaytirish", "Barcha mikroorganizmlar va sporalarni yo‘qotish", "Faqat hidni ketkazish", "Faqat viruslarni faolsizlantirish"], "answer": 1, "explanation": "Sterilizatsiya buyumdagi barcha mikroorganizmlar, jumladan bakteriya sporalarini ham yo‘qotishga qaratilgan." }
+      ]},
+      { "id": "micro-immunity", "name": "Immunologiyaga kirish", "questions": [
+        { "id": "m5", "question": "Antitanachalarni asosan qaysi hujayralar ishlab chiqaradi?", "options": ["Eritrotsitlar", "Plazmatik hujayralar", "Trombotsitlar", "Neyronlar"], "answer": 1, "explanation": "B-limfotsitlardan rivojlangan plazmatik hujayralar antigenlarga xos antitanachalar ishlab chiqaradi." },
+        { "id": "m6", "question": "Vaksinaning asosiy vazifasi nima?", "options": ["Kasallikni darhol davolash", "Immun xotira hosil qilishga yordam berish", "Barcha mikroblarni yo‘qotish", "Tana haroratini pasaytirish"], "answer": 1, "explanation": "Vaksina immun tizimini antigenni tanishga o‘rgatib, kelajakdagi himoyani kuchaytiradi." }
+      ]}
+    ]
+  },
+  {
+    "id": "pharmacology",
+    "title": "Farmakologiya",
+    "subtitle": "Dori vositalarining ta’siri",
+    "icon": "✚",
+    "color": "orange",
+    "difficulty": "advanced",
+    "xp": 180,
+    "price": 250,
+    "locked": true,
+    "modules": [
+      { "id": "pharm-basics", "name": "Farmakologiya asoslari", "questions": [
+        { "id": "p1", "question": "Dori vositasining farmakokinetikasi nimani o‘rganadi?", "options": ["Dorining organizmga ta’sirini", "Organizmning doriga ta’sirini", "Kasallik sababini", "Dori ishlab chiqarishni"], "answer": 1, "explanation": "Farmakokinetika organizmning doriga ta’sirini: so‘rilish, taqsimlanish, metabolizm va chiqarilishni o‘rganadi." },
+        { "id": "p2", "question": "Dori vositasining so‘rilishi nima deb ataladi?", "options": ["Absorbsiya", "Biotransformatsiya", "Ekskretsiya", "Taqsimlanish"], "answer": 0, "explanation": "Absorbsiya — dori vositasining yuborilgan joyidan qon aylanish tizimiga o‘tish jarayoni." }
+      ]}
+    ]
+  },
+  {
+    "id": "pediatrics",
+    "title": "Pediatriya",
+    "subtitle": "Bolalar salomatligi",
+    "icon": "♡",
+    "color": "rose",
+    "difficulty": "intermediate",
+    "xp": 150,
+    "price": 200,
+    "locked": true,
+    "modules": [
+      { "id": "pediatrics-growth", "name": "Bola rivojlanishi", "questions": [
+        { "id": "pd1", "question": "Yangi tug‘ilgan chaqaloqni baholashda qaysi shkala qo‘llanadi?", "options": ["Glazgo shkalasi", "Apgar shkalasi", "Borg shkalasi", "Silverman shkalasi"], "answer": 1, "explanation": "Apgar shkalasi chaqaloqning yurak urishi, nafas olishi, mushak tonusi, reflekslari va rangini baholaydi." },
+        { "id": "pd2", "question": "Ko‘krak suti bilan oziqlantirishning tavsiya etilgan faqat ona suti davri qancha?", "options": ["1 oy", "3 oy", "6 oy", "12 oy"], "answer": 2, "explanation": "WHO tavsiyalariga ko‘ra, dastlabki 6 oyda faqat ona suti bilan oziqlantirish tavsiya etiladi; keyin qo‘shimcha ovqat kiritilib, emizish davom ettiriladi." }
+      ]}
+    ]
+  }
+]

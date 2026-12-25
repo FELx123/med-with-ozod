@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1628" />
+    <meta name="description" content="MedPulse — tibbiy bilimlarni kundalik mashqlar bilan mustahkamlang." />
+    <title>MedPulse — tibbiy testlar</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231f7aff'/%3E%3Cpath d='M13 34h10l6-14 9 25 6-13h8' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" type="module"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand-button" id="brand-home" aria-label="Bosh sahifa">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M5 21h7l4-9 7 19 5-12h7" /></svg></span>
+          <span class="brand-copy"><strong data-brand>MedPulse</strong><small data-i18n="brandSubtitle">TIBBIY TESTLAR</small></span>
+        </button>
+        <div class="top-actions">
+          <button class="icon-button mobile-menu" id="menu-open" aria-label="Menyuni ochish"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" /></svg></button>
+          <button class="top-chip trophy-chip" data-view="stats" title="Statistika"><span>🏆</span><strong id="header-xp">0 XP</strong></button>
+          <button class="top-chip balance-chip" data-view="market"><strong id="header-balance">0 so‘m</strong><span>+</span></button>
+          <button class="top-chip streak-chip" data-view="stats"><span>🔥</span><strong id="header-streak">0 kun</strong></button>
+          <button class="icon-button fullscreen-button" id="fullscreen-toggle" aria-label="To‘liq ekran"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3" /></svg></button>
+        </div>
+      </header>
+
+      <div class="layout">
+        <div class="drawer-scrim" id="drawer-scrim"></div>
+        <aside class="sidebar" id="sidebar" aria-label="Profil va sozlamalar">
+          <div class="sidebar-top">
+            <div class="profile-block">
+              <span class="avatar" id="avatar-initial">O</span>
+              <span class="profile-copy"><strong id="profile-name">Ozod</strong><small id="profile-handle">@student</small></span>
+              <button class="icon-button close-drawer" id="menu-close" aria-label="Menyuni yopish">×</button>
+            </div>
+          </div>
+          <div class="side-scroll">
+            <section class="setting-group">
+              <div class="setting-heading"><span data-i18n="language">Til / Language</span><span class="heading-dot"></span></div>
+              <div class="language-switch" role="group" aria-label="Language">
+                <button data-language="uz">O‘zbek</button><button data-language="ru">Русский</button><button data-language="en">English</button>
+              </div>
+            </section>
+            <section class="setting-group">
+              <div class="setting-heading"><span data-i18n="appearance">Ko‘rinish</span></div>
+              <div class="theme-options">
+                <button class="theme-option" data-theme="day"><span class="theme-swatch day-swatch">☀</span><span data-i18n="day">Kunduzgi</span></button>
+                <button class="theme-option" data-theme="study"><span class="theme-swatch study-swatch">◒</span><span data-i18n="study">O‘qish</span></button>
+                <button class="theme-option" data-theme="night"><span class="theme-swatch night-swatch">☾</span><span data-i18n="night">Tungi</span></button>
+                <button class="theme-option" data-theme="holiday"><span class="theme-swatch holiday-swatch">✦</span><span data-i18n="holiday">Bayram</span></button>
+              </div>
+            </section>
+            <section class="setting-group">
+              <div class="setting-heading"><span data-i18n="fontSize">Shrift o‘lchami</span></div>
+              <div class="segmented" id="font-control">
+                <button data-font="small" data-i18n="small">Kichik</button><button data-font="medium" data-i18n="medium">O‘rta</button><button data-font="large" data-i18n="large">Katta</button>
+              </div>
+            </section>
+            <section class="setting-group toggle-group">
+              <label class="setting-toggle"><span data-i18n="autoNext">Keyingi savolga avtomatik o‘tish</span><input type="checkbox" id="auto-next" /><i></i></label>
+              <label class="setting-toggle"><span data-i18n="keepAwake">Testda ekran o‘chmasin</span><input type="checkbox" id="wake-lock" /><i></i></label>
+              <label class="setting-toggle"><span data-i18n="fullScreen">To‘liq ekran</span><input type="checkbox" id="fullscreen-setting" /><i></i></label>
+            </section>
+            <section class="setting-group">
+              <div class="setting-heading"><span data-i18n="dailyGoal">Kunlik maqsad (savol)</span></div>
+              <div class="goal-options">
+                <button data-goal="10">10</button><button data-goal="20">20</button><button data-goal="30">30</button><button data-goal="50">50</button><button data-goal="100">100</button>
+              </div>
+            </section>
+            <div class="sidebar-note"><span class="note-icon">✦</span><span data-i18n="sidebarNote">Har kuni ozgina — katta natija.</span></div>
+          </div>
+        </aside>
+
+        <main class="main-content">
+          <section class="view-panel active" id="view-tests" data-panel="tests">
+            <div class="welcome-row">
+              <div><p class="eyebrow" data-i18n="welcomeEyebrow">BUGUNGI O‘QUV REJANGIZ</p><h1 data-i18n="welcomeTitle">Bilimingizni mustahkamlang<span class="accent-period">.</span></h1><p class="welcome-subtitle" data-i18n="welcomeSubtitle">Qisqa mashqlar. Aniq progress. Ishonchli bilim.</p></div>
+              <div class="date-pill"><span class="live-dot"></span><span id="today-label"></span></div>
+            </div>
+            <section class="hero-card" id="hero-card">
+              <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+              <div class="hero-content"><span class="hero-kicker" id="hero-kicker">MEDPULSE · DAILY</span><h2 id="hero-title">Har bir savol —<br />yangi imkoniyat.</h2><p id="hero-description">Bugun bilimingizga vaqt ajrating. Kichik qadamlar katta marraga olib boradi.</p><div class="hero-progress"><span class="hero-progress-label" id="goal-caption">Kunlik maqsad</span><div class="progress-track"><span id="daily-progress-bar"></span></div><strong id="daily-progress-text">0 / 20</strong></div></div>
+              <div class="hero-art" aria-hidden="true"><div class="art-glow"></div><div class="medical-cross">+</div><div class="art-card art-card-main"><svg viewBox="0 0 160 110"><path d="M5 58h31l17-38 25 72 22-48 12 20h43" /></svg></div><div class="art-card art-card-small"><span>♥</span><div><i></i><i></i><i></i></div></div><span class="art-spark spark-a">✦</span><span class="art-spark spark-b">✧</span></div>
+            </section>
+            <div class="section-heading"><div><p class="eyebrow" data-i18n="learningPath">O‘QUV YO‘NALISHLARI</p><h2 data-i18n="chooseSubject">Fanni tanlang</h2></div><label class="search-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m16 16 4 4" /></svg><input id="catalog-search" type="search" placeholder="Fan yoki mavzu qidirish" data-i18n-placeholder="searchPlaceholder" /></label></div>
+            <div class="filter-row" id="difficulty-filters"><button class="filter-button selected" data-filter="all" data-i18n="allSubjects">Barcha fanlar</button><button class="filter-button" data-filter="beginner" data-i18n="beginner">Boshlang‘ich</button><button class="filter-button" data-filter="intermediate" data-i18n="intermediate">O‘rta</button><button class="filter-button" data-filter="advanced" data-i18n="advanced">Yuqori</button></div>
+            <div class="module-grid" id="module-grid"></div>
+            <section class="study-tip"><div class="tip-icon">✦</div><div><strong data-i18n="tipTitle">Bugungi maslahat</strong><p data-i18n="tipText">Mavzuni o‘qib bo‘lgach, testni bajaring — faol eslab qolish uzoq muddatli xotirani kuchaytiradi.</p></div><span class="tip-sparkle">✧</span></section>
+          </section>
+          <section class="view-panel" id="view-favorites" data-panel="favorites"></section>
+          <section class="view-panel" id="view-market" data-panel="market"></section>
+          <section class="view-panel" id="view-purchases" data-panel="purchases"></section>
+          <section class="view-panel" id="view-stats" data-panel="stats"></section>
+          <section class="view-panel" id="view-profile" data-panel="profile"></section>
+          <section class="view-panel" id="view-quiz" data-panel="quiz"></section>
+        </main>
+      </div>
+      <nav class="bottom-nav" aria-label="Asosiy navigatsiya">
+        <button class="nav-item active" data-view="tests"><span>⌘</span><small data-i18n="navTests">Testlar</small></button>
+        <button class="nav-item" data-view="purchases"><span>▣</span><small data-i18n="navPurchases">Xaridlar</small></button>
+        <button class="nav-item" data-view="favorites"><span>♡</span><small data-i18n="navFavorites">Sevimli</small></button>
+        <button class="nav-item" data-view="market"><span>◇</span><small data-i18n="navMarket">Market</small></button>
+        <button class="nav-item" data-view="stats"><span>▥</span><small data-i18n="navStats">Statistika</small></button>
+        <button class="nav-item" data-view="profile"><span>◉</span><small data-i18n="navProfile">Meniki</small></button>
+      </nav>
+      <input id="import-file" class="hidden-input" type="file" accept="application/json,.json" />
+      <div class="toast-region" id="toast-region" aria-live="polite"></div>
+    </div>
+  </body>
+</html>
