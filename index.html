@@ -8,6 +8,7 @@
     <title>MedPulse — tibbiy testlar</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231f7aff'/%3E%3Cpath d='M13 34h10l6-14 9 25 6-13h8' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="./styles.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
     <script src="./app.js" type="module"></script>
   </head>
   <body>
@@ -108,5 +109,16 @@
       <input id="import-file" class="hidden-input" type="file" accept="application/json,.json" />
       <div class="toast-region" id="toast-region" aria-live="polite"></div>
     </div>
+    <div id="tg-login-modal" style="display:none; position:fixed; inset:0; background:rgba(11,22,40,0.95); z-index:9999; align-items:center; justify-content:center; padding:16px;">
+  <div style="background:#111c33; padding:28px 24px; border-radius:16px; text-align:center; border:1px solid #243456; max-width:340px; width:100%;">
+    <h2 style="color:#ffffff; margin:0 0 8px; font-size:22px;">Med with Ozod</h2>
+    <p style="color:#94a3b8; font-size:14px; margin:0 0 22px; line-height:1.5;">
+      Testlarni yechish va XP natijalaringizni saqlash uchun Telegram orqali kiring.
+    </p>
+    <a href="https://t.me/Seessiyachibot" target="_blank" style="display:block; width:100%; padding:12px 0; background:#2563eb; color:#ffffff; text-decoration:none; border-radius:10px; font-weight:600; font-size:15px;">
+      Telegram orqali kirish
+    </a>
+  </div>
+</div>
   </body>
 </html>
