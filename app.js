@@ -66,8 +66,8 @@ function readState() {
   }
 }
 
-syncTelegramAuth(state);
 const state = readState();
+syncTelegramAuth(state);
 let subjects = [];
 let translations = {};
 let activeView = "tests";
