@@ -41,6 +41,32 @@ function readState() {
   }
 }
 
+  function syncTelegramAuth(state) {
+  const tg = window.Telegram?.WebApp;
+  const modal = document.getElementById("tg-login-modal");
+  const user = tg?.initDataUnsafe?.user;
+
+  if (tg) {
+    tg.ready();
+    tg.expand();
+  }
+
+  if (user) {
+    const fullName = [user.first_name, user.last_name].filter(Boolean).join(" ").trim();
+    state.profile = {
+      ...(state.profile || {}),
+      id: user.id,
+      name: fullName || state.profile?.name || "Student",
+      username: user.username ? `@${user.username}` : (state.profile?.username || "student")
+    };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    if (modal) modal.style.display = "none";
+  } else if (modal) {
+    modal.style.display = "flex";
+  }
+}
+
+syncTelegramAuth(state);
 const state = readState();
 let subjects = [];
 let translations = {};
